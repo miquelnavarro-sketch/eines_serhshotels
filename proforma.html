@@ -131,6 +131,13 @@
         td { padding: 8px 4px; border-bottom: 1px solid #eee; vertical-align: middle; }
         input[type="text"], input[type="number"], input[type="date"], select { width: 100%; padding: 6px 4px; border: 1px solid var(--border); border-radius: 4px; font-size: 12px; }
 
+        /* Lletra més petita per als conceptes en pantalla */
+        .concept-cell select,
+        .concept-cell input {
+            font-size: 10.5px !important;
+            padding: 5px 4px !important;
+        }
+
         /* Concepte amb text complet per impressió */
         .concept-print-text { display: none; }
 
@@ -297,14 +304,14 @@
             .pay-mode-select, .pay-days-input, .pay-date { display: none !important; }
             .payment-row .print-pay-text { display: inline !important; font-weight: normal; }
 
-            /* MOSTRAR CONCEPTE SENCER AMB SALT DE LÍNIA EN IMPRIMIR */
+            /* MOSTRAR CONCEPTE SENCER AMB LLETRA MÉS PETITA EN IMPRIMIR */
             .concept-cell select, .concept-cell input { display: none !important; }
             .concept-print-text { 
                 display: block !important; 
                 white-space: normal !important; 
                 word-wrap: break-word !important; 
-                font-size: 11.5px; 
-                line-height: 1.3;
+                font-size: 10px !important; 
+                line-height: 1.2 !important;
                 color: #222;
             }
 
